@@ -6,7 +6,7 @@ type: "knowledge"
 theme: "writing"
 owner: "Tim 06"
 priority: P0
-status: draft
+status: in-review
 ai_usage: "AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, templat, dan contoh; seluruh kebijakan, format sitasi, dan angka dicek ke sumber asli (COPE, Nature, APA Style/McAdoo, Walters & Wilder)."
 ---
 
@@ -70,6 +70,14 @@ Sitasi yang benar memenuhi tiga syarat:
 3. Buka abstrak atau teks lengkap, lalu pastikan isinya mendukung klaimmu.
 4. Jika tidak ditemukan atau tidak cocok, **hapus atau ganti** sumbernya. Jangan dipertahankan.
 5. Jika teks lengkap terkunci *paywall*, cari versi *open access* (preprint, repositori kampus) atau ganti dengan sumber yang bisa dibuka.
+
+**Membedakan referensi yang "benar-benar relevan" vs. "sekadar mirip topik":**
+
+Jangan berhenti hanya karena judul paper memuat kata kunci yang sama. Cek tiga pertanyaan cepat berikut di abstrak/hasil:
+
+- **Apa yang diukur?** Jika klaimmu menyebut *kenaikan skor tes*, paper yang hanya mengukur *persepsi/pendapat mahasiswa* baru sekadar mirip topik, belum cocok sebagai bukti skor.
+- **Siapa konteksnya?** Paper tentang *siswa SD/SMP* atau *bidang kedokteran* belum tentu berlaku langsung untuk klaim tentang *mahasiswa teknik*.
+- **Apa jenis temuannya?** Studi *korelasi* atau *survei* hanya mendukung hubungan/pola, bukan klaim sebab-akibat.
 
 **Templat tabel cek sitasi** (dipakai di akhir tulisan sebelum dikumpulkan):
 
@@ -136,14 +144,21 @@ flowchart LR
 
 1. **Cek referensi 1** di doi.org → terbuka, judul dan penulis cocok, abstrak relevan → **dipakai**.
 2. **Cek referensi 2** → DOI mengarah ke paper lain dengan judul berbeda → **dihapus**; ini contoh sitasi fabrikasi atau keliru.
-3. **Cek referensi 3** → paper ada, tetapi isinya tentang matematika SMA, bukan menulis → **dihapus** dari daftar bukti menulis (atau hanya dipakai jika memang relevan sebagai analogi dan dinyatakan jujur).
+3. **Cek referensi 3** → paper ada, tetapi isinya tentang matematika SMA, bukan menulis → **dihapus dan diganti** dengan sumber yang membahas menulis (atau hanya dipakai jika memang relevan sebagai analogi dan dinyatakan jujur).
 4. **Rekam di tabel cek sitasi:**
 
 | Klaim di tulisan | Sumber dari AI | Cek DOI / Google Scholar | Ada · Akurat · Cocok? | Keputusan |
 | --- | --- | --- | --- | --- |
 | AI memengaruhi kualitas draf menulis mahasiswa | Referensi 1 (terverifikasi) | DOI terbuka; judul, penulis, abstrak sesuai | Ada · Akurat · Cocok | **Dipakai** |
 | Mahasiswa sering terlalu percaya pada draf AI | Referensi 2 (DOI acak) | DOI mengarah ke artikel lain yang tidak terkait | Ada (DOI lain) · Tidak akurat · Tidak cocok | **Dihapus** |
-| AI menurunkan kemampuan menulis kritis | Referensi 3 (topik matematika SMA) | Paper ada & metadata akurat, tetapi membahas matematika SMA | Ada · Akurat · Tidak cocok dengan klaim | **Diganti** |
+| AI menurunkan kemampuan menulis kritis | Referensi 3 (topik matematika SMA) | Paper ada & metadata akurat, tetapi membahas matematika SMA | Ada · Akurat · Tidak cocok dengan klaim | **Dihapus dan diganti** |
+
+**Contoh kasus tambahan (judul mirip topik, tetapi ukuran berbeda):**
+
+- **Klaim di draf:** *"Penggunaan AI generatif terbukti menaikkan nilai UTS menulis mahasiswa teknik sebesar 20%."*
+- **Sumber yang disarankan AI:** Artikel berjudul *"Students' voices on generative AI: perceptions, benefits, and challenges in higher education"* (membahas AI generatif di perguruan tinggi, **judul mirip topik**).
+- **Hasil cek abstrak/metode:** Paper tersebut mengukur **persepsi dan kekhawatiran mahasiswa lewat survei**, bukan mengukur kenaikan nilai UTS mahasiswa teknik.
+- **Keputusan:** **Dihapus dan diganti** untuk klaim kenaikan nilai UTS (atau hanya dipakai bila klaimnya diubah menjadi klaim tentang persepsi mahasiswa).
 
 5. **Bandingkan pernyataan penggunaan AI:**
 
@@ -183,7 +198,14 @@ flowchart LR
 ## Peer review, uji pengguna, dan refleksi
 
 - Kontributor: draf awal disusun oleh Grasella (L/C Tim 05) pada 6 Desember 2026; dilengkapi dan disunting oleh Muhammad Rizqi Azhar (Tim 06) pada bagian batas etis pemakaian AI, temuan kesalahan substantif sitasi nyata (Walters & Wilder, 2023), tanda bahaya (*red flags*) sitasi AI, contoh format sitasi APA & templat pernyataan atribusi AI, miskonsepsi tambahan, tabel cek sitasi pada contoh penerapan, serta Soal 3.
-- Reviewer dari tim lain: **[TODO – reviewer Tim 05 / Tim 07 (mitra review lintas tim)]**
-- Bukti uji: **[TODO – Rizqi]** minta 1 mahasiswa di luar tim membaca materi, lalu mengerjakan Soal 1–3 dan mengecek 3 referensi buatan AI memakai protokol cek sitasi; catat hasilnya.
-- Temuan dan revisi: **[TODO]**
-- Tautan PR/Issue: **[TODO]**
+- Reviewer dari tim lain: Faiq Fadhlul Bahri (K-W01, Tim 05).
+- Bukti uji: 1 mahasiswa di luar Tim 06 (`U04`, anonim, izin dokumentasi anonim disetujui pada 6 Desember 2026) membaca modul lalu mengerjakan Soal 1–3 tanpa melihat kunci serta mengecek 3 simulasi sitasi AI memakai protokol cek sitasi. **Hasil:**
+  - *Soal 1–3:* terjawab tepat seluruhnya (Soal 1 mengidentifikasi *overclaim* korelasi vs. sebab-akibat serta perlunya cek angka 80% ke sumber asli; Soal 2 memilih `(c)`; Soal 3 mengidentifikasi syarat kecocokan isi tidak terpenuhi dan menyarankan mengganti sumber).
+  - *Cek 3 referensi:* Ref A (`Dipakai`, DOI/penulis/isi sesuai klaim), Ref B (`Dihapus dan diganti`, DOI mengarah ke artikel lain), dan Ref C (`Dihapus dan diganti`, artikel nyata tentang IMRAD bukan skor esai mahasiswa teknik) seluruhnya diidentifikasi dengan tepat.
+  - *Umpan balik penguji:* protokol cek sitasi paling membantu karena menunjukkan bahwa DOI valid belum tentu isinya cocok dengan klaim; bagian yang masih membingungkan adalah membedakan referensi yang benar-benar relevan dengan yang sekadar punya judul/topik mirip, dan penguji menyarankan penambahan contoh kasus.
+- Temuan dan revisi:
+  1. Istilah keputusan pada Referensi 3 di bagian *Contoh penerapan* (poin 3 "dihapus" vs. tabel "Diganti") → diselaraskan menjadi **"dihapus dan diganti"** pada teks langkah maupun tabel cek sitasi.
+  2. Kelengkapan bagian *Peer review, uji pengguna, dan refleksi* → nama reviewer lintas tim, tautan PR #41, dan hasil uji pengguna nyata (`U04`) telah dicatat lengkap.
+  3. Status metadata YAML → diperbarui menjadi `in-review` bersamaan dengan `ARTIFACT_REGISTER.csv` dan `catalog.qmd` agar lolos validasi `scripts/check_artifacts.py` (menunggu persetujuan final reviewer sebelum dinaikkan ke `reviewed`).
+  4. Tindak lanjut umpan balik `U04` → ditambahkan panduan 3 pertanyaan pembeda referensi *"benar-benar relevan"* vs. *"sekadar mirip topik"* di Subbab 2 serta 1 contoh kasus tambahan di *Contoh penerapan*.
+- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/41
